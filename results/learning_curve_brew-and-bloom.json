@@ -1,0 +1,46 @@
+{
+  "brand": "Brew & Bloom Coffee Co.",
+  "stages": [
+    {
+      "stage": "No memory",
+      "events": 0,
+      "mean": 45.3,
+      "min": 39,
+      "max": 50,
+      "n": 3
+    },
+    {
+      "stage": "After 10 events",
+      "events": 10,
+      "mean": 68,
+      "min": 60,
+      "max": 74,
+      "n": 3
+    },
+    {
+      "stage": "After 30 events",
+      "events": 30,
+      "mean": 79.3,
+      "min": 73,
+      "max": 85,
+      "n": 3
+    },
+    {
+      "stage": "All 73 events",
+      "events": 73,
+      "mean": 79,
+      "min": 75,
+      "max": 83,
+      "n": 3
+    },
+    {
+      "stage": "All events + learned observations",
+      "events": 73,
+      "mean": 95.3,
+      "min": 93,
+      "max": 100,
+      "n": 3
+    }
+  ],
+  "generated_at": "2026-12-19 15:30"
+}

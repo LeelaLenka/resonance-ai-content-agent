@@ -1,0 +1,530 @@
+{
+  "brand": {
+    "id": "kinetic-wear",
+    "name": "Kinetic Wear",
+    "industry": "D2C activewear brand",
+    "city": "Bengaluru",
+    "client_contact": "Rohan Mehta (Head of Growth)"
+  },
+  "onboarding_brief": [
+    "Kinetic Wear is a direct-to-consumer activewear brand from Bengaluru selling running and gym apparel online.",
+    "Kinetic Wear's audience is urban runners and gym-goers aged 20-35 across Bengaluru, Mumbai and Delhi.",
+    "Kinetic Wear's client contact is Rohan Mehta, Head of Growth, who cares mostly about link clicks to the online store.",
+    "Kinetic Wear's hero products are the AeroRun tee, FlexCore leggings and the StrideLite running shorts."
+  ],
+  "ground_truth": {
+    "voice": "Energetic, motivational, direct. Second person ('you'). Numbers and challenges. Bold, never fluffy.",
+    "rules": [
+      "Always include a clear call to action to shop via link in bio.",
+      "Reels with athlete stories perform best.",
+      "Evenings 7-9 PM are the best posting time.",
+      "Price drops and sale posts are acceptable and drive clicks for this brand.",
+      "Up to 5 hashtags, #MoveKinetic always included."
+    ],
+    "performance": [
+      "Reels outperform everything else by about 2x.",
+      "Athlete / customer transformation stories get the most saves.",
+      "Weekend posts underperform."
+    ],
+    "banned_words": [
+      "lazy",
+      "fat"
+    ],
+    "required_hashtag": "#MoveKinetic",
+    "max_hashtags": 5,
+    "max_words": 80,
+    "max_emoji": 4,
+    "best_pillars": [
+      "athlete_story",
+      "challenge"
+    ],
+    "best_formats": [
+      "reel"
+    ],
+    "best_days": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "worst_days": [
+      "Saturday",
+      "Sunday"
+    ],
+    "best_hours": [
+      19,
+      21
+    ],
+    "ends_with_question": false,
+    "required_phrase": "link in bio",
+    "signal_keywords": [
+      "km",
+      "reps",
+      "challenge",
+      "run",
+      "you",
+      "your",
+      "minutes",
+      "days"
+    ]
+  },
+  "posts": [
+    {
+      "post_id": "KIN-001",
+      "date": "2026-09-24",
+      "day_of_week": "Thursday",
+      "time": "21:45",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "The AeroRun tee: 120 g, sweat-wicking, zero chafe. Built for Bengaluru humidity. Shop via link in bio. #MoveKinetic #Running",
+      "metrics": {
+        "reach": 22985,
+        "likes": 206,
+        "comments": 15,
+        "shares": 17,
+        "saves": 17,
+        "engagement_rate_pct": 1.11
+      },
+      "followers_at_post": 42117
+    },
+    {
+      "post_id": "KIN-002",
+      "date": "2026-09-26",
+      "day_of_week": "Saturday",
+      "time": "19:15",
+      "pillar": "athlete_story",
+      "format": "carousel",
+      "caption": "6 months ago Sneha couldn't run 2 km. Last Sunday she finished the TCS World 10K in 58 minutes. 🔥 Her kit: AeroRun tee + StrideLite shorts. Your turn. Shop via link in bio. #MoveKinetic #Running #Bengaluru",
+      "metrics": {
+        "reach": 35404,
+        "likes": 1046,
+        "comments": 91,
+        "shares": 107,
+        "saves": 273,
+        "engagement_rate_pct": 4.28
+      },
+      "followers_at_post": 42167
+    },
+    {
+      "post_id": "KIN-003",
+      "date": "2026-09-27",
+      "day_of_week": "Sunday",
+      "time": "07:30",
+      "pillar": "challenge",
+      "format": "reel",
+      "caption": "30-day 5K challenge starts Monday. Run 3x a week, log it, tag us. Finishers get early access to our new drop. You in? #MoveKinetic #30DayChallenge",
+      "metrics": {
+        "reach": 36934,
+        "likes": 824,
+        "comments": 163,
+        "shares": 99,
+        "saves": 81,
+        "engagement_rate_pct": 3.16
+      },
+      "followers_at_post": 42213
+    },
+    {
+      "post_id": "KIN-004",
+      "date": "2026-09-28",
+      "day_of_week": "Monday",
+      "time": "13:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "FlexCore leggings now in 3 new colours. Squat-proof. Pocket-ready. Link in bio. #MoveKinetic #Activewear",
+      "metrics": {
+        "reach": 16562,
+        "likes": 123,
+        "comments": 9,
+        "shares": 17,
+        "saves": 11,
+        "engagement_rate_pct": 0.97
+      },
+      "followers_at_post": 42278
+    },
+    {
+      "post_id": "KIN-005",
+      "date": "2026-09-29",
+      "day_of_week": "Tuesday",
+      "time": "20:30",
+      "pillar": "product",
+      "format": "reel",
+      "caption": "The AeroRun tee: 120 g, sweat-wicking, zero chafe. Built for Bengaluru humidity. Shop via link in bio. #MoveKinetic #Running",
+      "metrics": {
+        "reach": 34444,
+        "likes": 1148,
+        "comments": 86,
+        "shares": 100,
+        "saves": 100,
+        "engagement_rate_pct": 4.16
+      },
+      "followers_at_post": 42300
+    },
+    {
+      "post_id": "KIN-006",
+      "date": "2026-10-01",
+      "day_of_week": "Thursday",
+      "time": "07:30",
+      "pillar": "athlete_story",
+      "format": "reel",
+      "caption": "Arjun trains at 5 AM before his 9-hour shift. No excuses, just reps. 💪 FlexCore keeps up. Link in bio. #MoveKinetic #GymLife",
+      "metrics": {
+        "reach": 27868,
+        "likes": 2561,
+        "comments": 230,
+        "shares": 359,
+        "saves": 691,
+        "engagement_rate_pct": 13.78
+      },
+      "followers_at_post": 42357
+    },
+    {
+      "post_id": "KIN-007",
+      "date": "2026-10-02",
+      "day_of_week": "Friday",
+      "time": "20:00",
+      "pillar": "challenge",
+      "format": "carousel",
+      "caption": "100 squats a day for 7 days. Who's starting today? 🏋️ Drop a 💯 if you're in. #MoveKinetic #Challenge",
+      "metrics": {
+        "reach": 28157,
+        "likes": 655,
+        "comments": 128,
+        "shares": 69,
+        "saves": 64,
+        "engagement_rate_pct": 3.25
+      },
+      "followers_at_post": 42425
+    },
+    {
+      "post_id": "KIN-008",
+      "date": "2026-10-05",
+      "day_of_week": "Monday",
+      "time": "21:45",
+      "pillar": "athlete_story",
+      "format": "single_image",
+      "caption": "6 months ago Sneha couldn't run 2 km. Last Sunday she finished the TCS World 10K in 58 minutes. 🔥 Her kit: AeroRun tee + StrideLite shorts. Your turn. Shop via link in bio. #MoveKinetic #Running #Bengaluru",
+      "metrics": {
+        "reach": 37324,
+        "likes": 795,
+        "comments": 69,
+        "shares": 89,
+        "saves": 209,
+        "engagement_rate_pct": 3.11
+      },
+      "followers_at_post": 42483
+    },
+    {
+      "post_id": "KIN-009",
+      "date": "2026-10-09",
+      "day_of_week": "Friday",
+      "time": "20:15",
+      "pillar": "education",
+      "format": "carousel",
+      "caption": "How to pick running shorts: liner or no liner, 5\" or 7\", pockets. Save this. #MoveKinetic #RunningTips",
+      "metrics": {
+        "reach": 21295,
+        "likes": 279,
+        "comments": 25,
+        "shares": 45,
+        "saves": 76,
+        "engagement_rate_pct": 2.0
+      },
+      "followers_at_post": 42529
+    },
+    {
+      "post_id": "KIN-010",
+      "date": "2026-10-17",
+      "day_of_week": "Saturday",
+      "time": "20:30",
+      "pillar": "promo",
+      "format": "reel",
+      "caption": "End of season sale: up to 40% off StrideLite shorts. 48 hours only. Link in bio. #MoveKinetic #Sale",
+      "metrics": {
+        "reach": 27951,
+        "likes": 922,
+        "comments": 70,
+        "shares": 98,
+        "saves": 81,
+        "engagement_rate_pct": 4.19
+      },
+      "followers_at_post": 42549
+    },
+    {
+      "post_id": "KIN-011",
+      "date": "2026-10-18",
+      "day_of_week": "Sunday",
+      "time": "21:15",
+      "pillar": "education",
+      "format": "single_image",
+      "caption": "Stretch for 5 minutes after every run. Here's the routine our coaches swear by. #MoveKinetic",
+      "metrics": {
+        "reach": 21291,
+        "likes": 157,
+        "comments": 13,
+        "shares": 18,
+        "saves": 41,
+        "engagement_rate_pct": 1.08
+      },
+      "followers_at_post": 42586
+    },
+    {
+      "post_id": "KIN-012",
+      "date": "2026-10-20",
+      "day_of_week": "Tuesday",
+      "time": "13:15",
+      "pillar": "athlete_story",
+      "format": "carousel",
+      "caption": "Arjun trains at 5 AM before his 9-hour shift. No excuses, just reps. 💪 FlexCore keeps up. Link in bio. #MoveKinetic #GymLife",
+      "metrics": {
+        "reach": 30447,
+        "likes": 1038,
+        "comments": 92,
+        "shares": 137,
+        "saves": 277,
+        "engagement_rate_pct": 5.07
+      },
+      "followers_at_post": 42643
+    },
+    {
+      "post_id": "KIN-013",
+      "date": "2026-10-31",
+      "day_of_week": "Saturday",
+      "time": "20:00",
+      "pillar": "challenge",
+      "format": "carousel",
+      "caption": "30-day 5K challenge starts Monday. Run 3x a week, log it, tag us. Finishers get early access to our new drop. You in? #MoveKinetic #30DayChallenge",
+      "metrics": {
+        "reach": 34147,
+        "likes": 491,
+        "comments": 99,
+        "shares": 72,
+        "saves": 49,
+        "engagement_rate_pct": 2.08
+      },
+      "followers_at_post": 42678
+    },
+    {
+      "post_id": "KIN-014",
+      "date": "2026-11-05",
+      "day_of_week": "Thursday",
+      "time": "21:45",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "FlexCore leggings now in 3 new colours. Squat-proof. Pocket-ready. Link in bio. #MoveKinetic #Activewear",
+      "metrics": {
+        "reach": 21710,
+        "likes": 267,
+        "comments": 20,
+        "shares": 28,
+        "saves": 23,
+        "engagement_rate_pct": 1.56
+      },
+      "followers_at_post": 42718
+    },
+    {
+      "post_id": "KIN-015",
+      "date": "2026-11-09",
+      "day_of_week": "Monday",
+      "time": "13:15",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "The AeroRun tee: 120 g, sweat-wicking, zero chafe. Built for Bengaluru humidity. Shop via link in bio. #MoveKinetic #Running",
+      "metrics": {
+        "reach": 15650,
+        "likes": 126,
+        "comments": 9,
+        "shares": 9,
+        "saves": 10,
+        "engagement_rate_pct": 0.98
+      },
+      "followers_at_post": 42771
+    },
+    {
+      "post_id": "KIN-016",
+      "date": "2026-11-12",
+      "day_of_week": "Thursday",
+      "time": "07:30",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "FlexCore leggings now in 3 new colours. Squat-proof. Pocket-ready. Link in bio. #MoveKinetic #Activewear",
+      "metrics": {
+        "reach": 17820,
+        "likes": 180,
+        "comments": 13,
+        "shares": 18,
+        "saves": 15,
+        "engagement_rate_pct": 1.27
+      },
+      "followers_at_post": 42841
+    },
+    {
+      "post_id": "KIN-017",
+      "date": "2026-11-13",
+      "day_of_week": "Friday",
+      "time": "20:15",
+      "pillar": "education",
+      "format": "reel",
+      "caption": "How to pick running shorts: liner or no liner, 5\" or 7\", pockets. Save this. #MoveKinetic #RunningTips",
+      "metrics": {
+        "reach": 34434,
+        "likes": 1404,
+        "comments": 123,
+        "shares": 161,
+        "saves": 370,
+        "engagement_rate_pct": 5.98
+      },
+      "followers_at_post": 42885
+    },
+    {
+      "post_id": "KIN-018",
+      "date": "2026-11-14",
+      "day_of_week": "Saturday",
+      "time": "19:00",
+      "pillar": "athlete_story",
+      "format": "carousel",
+      "caption": "6 months ago Sneha couldn't run 2 km. Last Sunday she finished the TCS World 10K in 58 minutes. 🔥 Her kit: AeroRun tee + StrideLite shorts. Your turn. Shop via link in bio. #MoveKinetic #Running #Bengaluru",
+      "metrics": {
+        "reach": 36224,
+        "likes": 1017,
+        "comments": 88,
+        "shares": 102,
+        "saves": 264,
+        "engagement_rate_pct": 4.06
+      },
+      "followers_at_post": 42930
+    },
+    {
+      "post_id": "KIN-019",
+      "date": "2026-11-23",
+      "day_of_week": "Monday",
+      "time": "19:00",
+      "pillar": "challenge",
+      "format": "single_image",
+      "caption": "100 squats a day for 7 days. Who's starting today? 🏋️ Drop a 💯 if you're in. #MoveKinetic #Challenge",
+      "metrics": {
+        "reach": 33176,
+        "likes": 775,
+        "comments": 151,
+        "shares": 84,
+        "saves": 75,
+        "engagement_rate_pct": 3.27
+      },
+      "followers_at_post": 42946
+    },
+    {
+      "post_id": "KIN-020",
+      "date": "2026-11-27",
+      "day_of_week": "Friday",
+      "time": "13:30",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "Price drop alert: AeroRun tee now Rs 999. Link in bio. #MoveKinetic #Deal",
+      "metrics": {
+        "reach": 23610,
+        "likes": 291,
+        "comments": 22,
+        "shares": 34,
+        "saves": 26,
+        "engagement_rate_pct": 1.58
+      },
+      "followers_at_post": 42983
+    },
+    {
+      "post_id": "KIN-021",
+      "date": "2026-12-03",
+      "day_of_week": "Thursday",
+      "time": "13:45",
+      "pillar": "product",
+      "format": "reel",
+      "caption": "The AeroRun tee: 120 g, sweat-wicking, zero chafe. Built for Bengaluru humidity. Shop via link in bio. #MoveKinetic #Running",
+      "metrics": {
+        "reach": 38138,
+        "likes": 1202,
+        "comments": 90,
+        "shares": 108,
+        "saves": 105,
+        "engagement_rate_pct": 3.95
+      },
+      "followers_at_post": 43045
+    },
+    {
+      "post_id": "KIN-022",
+      "date": "2026-12-07",
+      "day_of_week": "Monday",
+      "time": "07:30",
+      "pillar": "challenge",
+      "format": "carousel",
+      "caption": "30-day 5K challenge starts Monday. Run 3x a week, log it, tag us. Finishers get early access to our new drop. You in? #MoveKinetic #30DayChallenge",
+      "metrics": {
+        "reach": 27996,
+        "likes": 450,
+        "comments": 87,
+        "shares": 47,
+        "saves": 43,
+        "engagement_rate_pct": 2.24
+      },
+      "followers_at_post": 43110
+    },
+    {
+      "post_id": "KIN-023",
+      "date": "2026-12-08",
+      "day_of_week": "Tuesday",
+      "time": "19:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "FlexCore leggings now in 3 new colours. Squat-proof. Pocket-ready. Link in bio. #MoveKinetic #Activewear",
+      "metrics": {
+        "reach": 19876,
+        "likes": 281,
+        "comments": 21,
+        "shares": 25,
+        "saves": 24,
+        "engagement_rate_pct": 1.77
+      },
+      "followers_at_post": 43155
+    },
+    {
+      "post_id": "KIN-024",
+      "date": "2026-12-12",
+      "day_of_week": "Saturday",
+      "time": "07:15",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "The AeroRun tee: 120 g, sweat-wicking, zero chafe. Built for Bengaluru humidity. Shop via link in bio. #MoveKinetic #Running",
+      "metrics": {
+        "reach": 18853,
+        "likes": 104,
+        "comments": 8,
+        "shares": 15,
+        "saves": 9,
+        "engagement_rate_pct": 0.72
+      },
+      "followers_at_post": 43223
+    }
+  ],
+  "feedback": [
+    {
+      "date": "2026-09-27",
+      "kind": "note",
+      "note": "Rohan Mehta (client): 'Every post needs a link-in-bio call to action. Clicks are the KPI.'"
+    },
+    {
+      "date": "2026-10-09",
+      "kind": "approved",
+      "note": "Rohan Mehta (client) loved the Sneha 10K athlete reel: 'Real athlete stories sell better than product shots.'"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "note",
+      "note": "Rohan Mehta (client): 'Sale posts are fine for us, they drive clicks. Don't shy away from price.'"
+    },
+    {
+      "date": "2026-11-08",
+      "kind": "note",
+      "note": "Rohan Mehta (client): 'Weekend posts are dead. Focus on weekday evenings 7-9 PM.'"
+    }
+  ],
+  "period": {
+    "start": "2026-09-19",
+    "end": "2026-12-18"
+  }
+}

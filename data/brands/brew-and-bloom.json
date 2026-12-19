@@ -1,0 +1,1237 @@
+{
+  "brand": {
+    "id": "brew-and-bloom",
+    "name": "Brew & Bloom Coffee Co.",
+    "industry": "Specialty coffee roaster + 3 cafés",
+    "city": "Hyderabad",
+    "client_contact": "Ananya Rao (Brand Manager)"
+  },
+  "onboarding_brief": [
+    "Brew & Bloom Coffee Co. is a specialty coffee roaster in Hyderabad with three cafés: Jubilee Hills, Gachibowli and Banjara Hills.",
+    "Brew & Bloom sources single-origin beans from Araku Valley (Andhra Pradesh) and Chikmagalur (Karnataka) and roasts in small batches at its Kondapur roastery.",
+    "Brew & Bloom's main Instagram audience is young professionals aged 22-35 in Hyderabad, many working in the HITEC City / Gachibowli IT corridor.",
+    "Brew & Bloom's client contact at the agency is Ananya Rao, Brand Manager. She approves every post before it goes live.",
+    "Brew & Bloom's stated brand values are craft, warmth and community. Signature drinks: Araku Cold Brew, Filter Kaapi Tonic, Bloom Latte (rose + cardamom).",
+    "Brew & Bloom's primary channel is Instagram; the agency posts 4-5 times a week."
+  ],
+  "ground_truth": {
+    "voice": "Warm, playful, sensory; talks like a friendly barista, never corporate. Short punchy hook line (under 12 words). 1-2 emoji max.",
+    "rules": [
+      "Never use the words 'cheap', 'discount', 'sale', 'offer' or 'deal' - client sells on craft, not price.",
+      "Maximum 3 hashtags, and #BrewAndBloom must always be one of them.",
+      "Caption body under 60 words.",
+      "End with a question to the audience (drives comments).",
+      "Mention origin (Araku / Chikmagalur), farmers or the roasting process when possible."
+    ],
+    "performance": [
+      "Behind-the-scenes / origin / farmer stories get roughly 3x the engagement of product posts.",
+      "Carousels outperform single images; reels are second.",
+      "Tuesday and Thursday mornings (7-9 AM) are the best slots; Monday posts consistently flop.",
+      "Promotional / price-led posts perform worst and the client dislikes them.",
+      "Local Hyderabad references (IT-corridor commute, monsoon, Irani chai rivalry) lift engagement."
+    ],
+    "banned_words": [
+      "cheap",
+      "discount",
+      "sale",
+      "offer",
+      "deal",
+      "buy now",
+      "limited time"
+    ],
+    "required_hashtag": "#BrewAndBloom",
+    "max_hashtags": 3,
+    "max_words": 60,
+    "max_emoji": 2,
+    "best_pillars": [
+      "behind_the_scenes",
+      "origin_story"
+    ],
+    "best_formats": [
+      "carousel",
+      "reel"
+    ],
+    "best_days": [
+      "Tuesday",
+      "Thursday"
+    ],
+    "worst_days": [
+      "Monday"
+    ],
+    "best_hours": [
+      7,
+      9
+    ],
+    "ends_with_question": true,
+    "required_phrase": null,
+    "signal_keywords": [
+      "araku",
+      "chikmagalur",
+      "roast",
+      "farmer",
+      "harvest",
+      "origin",
+      "estate",
+      "kondapur",
+      "barista",
+      "hitec",
+      "gachibowli",
+      "jubilee",
+      "banjara",
+      "hyderabad"
+    ]
+  },
+  "posts": [
+    {
+      "post_id": "BRE-001",
+      "date": "2026-09-20",
+      "day_of_week": "Sunday",
+      "time": "08:00",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "WEEKEND SALE! 20% discount on all bean bags. Buy now, limited time offer!\n#BrewAndBloom #Sale #Discount #Coffee #Hyderabad #Deal",
+      "metrics": {
+        "reach": 6521,
+        "likes": 40,
+        "comments": 3,
+        "shares": 6,
+        "saves": 3,
+        "engagement_rate_pct": 0.8
+      },
+      "followers_at_post": 18457
+    },
+    {
+      "post_id": "BRE-002",
+      "date": "2026-09-22",
+      "day_of_week": "Tuesday",
+      "time": "20:15",
+      "pillar": "humor",
+      "format": "carousel",
+      "caption": "HITEC City traffic: 45 minutes.\nYour Araku Cold Brew: still cold when you reach. ☕\nPriorities sorted. What's your commute drink?",
+      "metrics": {
+        "reach": 12324,
+        "likes": 441,
+        "comments": 87,
+        "shares": 51,
+        "saves": 43,
+        "engagement_rate_pct": 5.05
+      },
+      "followers_at_post": 18487
+    },
+    {
+      "post_id": "BRE-003",
+      "date": "2026-09-23",
+      "day_of_week": "Wednesday",
+      "time": "08:30",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Introducing the Bloom Latte: espresso, steamed milk, rose and cardamom. Available at all three cafés.\n#BrewAndBloom #Coffee #Hyderabad #Latte #CafeLife #CoffeeLovers",
+      "metrics": {
+        "reach": 8156,
+        "likes": 124,
+        "comments": 9,
+        "shares": 11,
+        "saves": 10,
+        "engagement_rate_pct": 1.89
+      },
+      "followers_at_post": 18527
+    },
+    {
+      "post_id": "BRE-004",
+      "date": "2026-09-24",
+      "day_of_week": "Thursday",
+      "time": "20:30",
+      "pillar": "origin_story",
+      "format": "reel",
+      "caption": "Meet Lakshmi garu, who has grown coffee in Araku Valley for 22 years. 🌿\nEvery bag of our Araku Cold Brew beans starts on her hillside.\nWhat would you ask her if you could visit?",
+      "metrics": {
+        "reach": 12654,
+        "likes": 485,
+        "comments": 110,
+        "shares": 54,
+        "saves": 142,
+        "engagement_rate_pct": 6.25
+      },
+      "followers_at_post": 18571
+    },
+    {
+      "post_id": "BRE-005",
+      "date": "2026-09-25",
+      "day_of_week": "Friday",
+      "time": "08:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "New on the menu: Filter Kaapi Tonic. Bright, fizzy, refreshing. Try it today at Jubilee Hills, Gachibowli and Banjara Hills.\n#BrewAndBloom #NewMenu #Coffee #Hyderabad #Tonic",
+      "metrics": {
+        "reach": 8950,
+        "likes": 122,
+        "comments": 9,
+        "shares": 16,
+        "saves": 10,
+        "engagement_rate_pct": 1.75
+      },
+      "followers_at_post": 18618
+    },
+    {
+      "post_id": "BRE-006",
+      "date": "2026-09-26",
+      "day_of_week": "Saturday",
+      "time": "20:45",
+      "pillar": "behind_the_scenes",
+      "format": "carousel",
+      "caption": "5 AM at the Kondapur roastery. 🔥\nBatch #214 of Araku Cold Brew beans just hit second crack - that tiny snap is our favourite sound in the world.\nWhat's the first sound of your morning?",
+      "metrics": {
+        "reach": 15762,
+        "likes": 1474,
+        "comments": 345,
+        "shares": 204,
+        "saves": 443,
+        "engagement_rate_pct": 15.65
+      },
+      "followers_at_post": 18660
+    },
+    {
+      "post_id": "BRE-007",
+      "date": "2026-09-27",
+      "day_of_week": "Sunday",
+      "time": "07:30",
+      "pillar": "community",
+      "format": "single_image",
+      "caption": "This is Priya, who has ordered a Bloom Latte at Gachibowli every working day for a year. 🌸\nPriya, your next one's on us.\nTag your coffee buddy below!",
+      "metrics": {
+        "reach": 11974,
+        "likes": 216,
+        "comments": 16,
+        "shares": 29,
+        "saves": 19,
+        "engagement_rate_pct": 2.34
+      },
+      "followers_at_post": 18709
+    },
+    {
+      "post_id": "BRE-008",
+      "date": "2026-09-29",
+      "day_of_week": "Tuesday",
+      "time": "09:30",
+      "pillar": "behind_the_scenes",
+      "format": "reel",
+      "caption": "Ever wondered what 12 kg of green beans looks like before the roast?\nSwipe to watch Ravi turn Chikmagalur greens into the beans in your cup. ☕\nWhich roast level are you - light, medium or dark?",
+      "metrics": {
+        "reach": 18225,
+        "likes": 1039,
+        "comments": 255,
+        "shares": 205,
+        "saves": 328,
+        "engagement_rate_pct": 10.02
+      },
+      "followers_at_post": 18724
+    },
+    {
+      "post_id": "BRE-009",
+      "date": "2026-10-01",
+      "day_of_week": "Thursday",
+      "time": "07:30",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "Monday deal: buy 1 cold brew get 1 free! Cheap coffee to start your week.\n#BrewAndBloom #Offer #BOGO #Coffee #Hyderabad",
+      "metrics": {
+        "reach": 8007,
+        "likes": 74,
+        "comments": 5,
+        "shares": 6,
+        "saves": 6,
+        "engagement_rate_pct": 1.14
+      },
+      "followers_at_post": 18779
+    },
+    {
+      "post_id": "BRE-010",
+      "date": "2026-10-02",
+      "day_of_week": "Friday",
+      "time": "12:00",
+      "pillar": "product",
+      "format": "reel",
+      "caption": "Our Araku Cold Brew is now available in 1-litre bottles for home and office.\nOrder in-store or on our website.\n#BrewAndBloom #ColdBrew #Coffee #Hyderabad #Office",
+      "metrics": {
+        "reach": 10244,
+        "likes": 140,
+        "comments": 10,
+        "shares": 15,
+        "saves": 12,
+        "engagement_rate_pct": 1.73
+      },
+      "followers_at_post": 18794
+    },
+    {
+      "post_id": "BRE-011",
+      "date": "2026-10-03",
+      "day_of_week": "Saturday",
+      "time": "08:45",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "Flat 15% off on Bloom Latte this week only. Don't miss this offer!\n#BrewAndBloom #Discount #Coffee #Offer",
+      "metrics": {
+        "reach": 9201,
+        "likes": 66,
+        "comments": 4,
+        "shares": 5,
+        "saves": 5,
+        "engagement_rate_pct": 0.87
+      },
+      "followers_at_post": 18845
+    },
+    {
+      "post_id": "BRE-012",
+      "date": "2026-10-04",
+      "day_of_week": "Sunday",
+      "time": "08:15",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Fresh Chikmagalur Dark Roast beans are back in stock. 250 g and 500 g packs.\n#BrewAndBloom #CoffeeBeans #Hyderabad #Coffee",
+      "metrics": {
+        "reach": 9565,
+        "likes": 123,
+        "comments": 9,
+        "shares": 18,
+        "saves": 11,
+        "engagement_rate_pct": 1.68
+      },
+      "followers_at_post": 18868
+    },
+    {
+      "post_id": "BRE-013",
+      "date": "2026-10-06",
+      "day_of_week": "Tuesday",
+      "time": "09:30",
+      "pillar": "origin_story",
+      "format": "single_image",
+      "caption": "From Araku's misty slopes to your Gachibowli desk.\nThis harvest season we visited 4 farms, met 31 growers and tasted 60 lots.\nSwipe for the journey - which photo is your favourite?",
+      "metrics": {
+        "reach": 16901,
+        "likes": 1042,
+        "comments": 239,
+        "shares": 123,
+        "saves": 307,
+        "engagement_rate_pct": 10.12
+      },
+      "followers_at_post": 18931
+    },
+    {
+      "post_id": "BRE-014",
+      "date": "2026-10-07",
+      "day_of_week": "Wednesday",
+      "time": "08:15",
+      "pillar": "education",
+      "format": "single_image",
+      "caption": "3 mistakes that make your home filter coffee bitter:\n1. Water too hot\n2. Grind too fine\n3. Stale beans\nSave this for your next brew. Which one were you guilty of?",
+      "metrics": {
+        "reach": 14438,
+        "likes": 243,
+        "comments": 56,
+        "shares": 35,
+        "saves": 73,
+        "engagement_rate_pct": 2.82
+      },
+      "followers_at_post": 18974
+    },
+    {
+      "post_id": "BRE-015",
+      "date": "2026-10-08",
+      "day_of_week": "Thursday",
+      "time": "12:15",
+      "pillar": "origin_story",
+      "format": "carousel",
+      "caption": "Chikmagalur, 1,100 m above sea level. The shade trees here are older than our roastery.\nThat's why this lot tastes like dark chocolate and cardamom.\nHave you ever been to a coffee estate?",
+      "metrics": {
+        "reach": 12448,
+        "likes": 546,
+        "comments": 130,
+        "shares": 91,
+        "saves": 168,
+        "engagement_rate_pct": 7.51
+      },
+      "followers_at_post": 18989
+    },
+    {
+      "post_id": "BRE-016",
+      "date": "2026-10-10",
+      "day_of_week": "Saturday",
+      "time": "08:45",
+      "pillar": "behind_the_scenes",
+      "format": "carousel",
+      "caption": "Cupping Tuesday at the roastery.\nSix new lots, three tasters, one very serious slurping contest.\nWhich tasting note should we chase next: berry, chocolate or jaggery?",
+      "metrics": {
+        "reach": 15493,
+        "likes": 888,
+        "comments": 205,
+        "shares": 112,
+        "saves": 264,
+        "engagement_rate_pct": 9.48
+      },
+      "followers_at_post": 19008
+    },
+    {
+      "post_id": "BRE-017",
+      "date": "2026-10-11",
+      "day_of_week": "Sunday",
+      "time": "12:00",
+      "pillar": "origin_story",
+      "format": "carousel",
+      "caption": "Why single-origin? Because coffee from one hillside tastes like that hillside.\nOur Araku lot: honey, orange peel, a little spice.\nWhat does your morning cup taste like?",
+      "metrics": {
+        "reach": 17542,
+        "likes": 644,
+        "comments": 147,
+        "shares": 75,
+        "saves": 190,
+        "engagement_rate_pct": 6.02
+      },
+      "followers_at_post": 19053
+    },
+    {
+      "post_id": "BRE-018",
+      "date": "2026-10-12",
+      "day_of_week": "Monday",
+      "time": "20:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Seasonal special: Jaggery Mocha, made with organic jaggery from Anakapalli.\nAvailable for a limited time.\n#BrewAndBloom #Seasonal #Coffee #Hyderabad",
+      "metrics": {
+        "reach": 8261,
+        "likes": 49,
+        "comments": 3,
+        "shares": 7,
+        "saves": 4,
+        "engagement_rate_pct": 0.76
+      },
+      "followers_at_post": 19071
+    },
+    {
+      "post_id": "BRE-019",
+      "date": "2026-10-13",
+      "day_of_week": "Tuesday",
+      "time": "07:45",
+      "pillar": "behind_the_scenes",
+      "format": "single_image",
+      "caption": "Our head roaster Ravi has one rule: taste every batch. Yes, every batch.\nThat's ~40 cups before breakfast. 😅\nWhat's your coffee limit?",
+      "metrics": {
+        "reach": 13006,
+        "likes": 576,
+        "comments": 132,
+        "shares": 66,
+        "saves": 169,
+        "engagement_rate_pct": 7.25
+      },
+      "followers_at_post": 19114
+    },
+    {
+      "post_id": "BRE-020",
+      "date": "2026-10-14",
+      "day_of_week": "Wednesday",
+      "time": "09:00",
+      "pillar": "origin_story",
+      "format": "single_image",
+      "caption": "Meet Lakshmi garu, who has grown coffee in Araku Valley for 22 years. 🌿\nEvery bag of our Araku Cold Brew beans starts on her hillside.\nWhat would you ask her if you could visit?",
+      "metrics": {
+        "reach": 18030,
+        "likes": 645,
+        "comments": 153,
+        "shares": 101,
+        "saves": 197,
+        "engagement_rate_pct": 6.08
+      },
+      "followers_at_post": 19180
+    },
+    {
+      "post_id": "BRE-021",
+      "date": "2026-10-15",
+      "day_of_week": "Thursday",
+      "time": "07:45",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Introducing the Bloom Latte: espresso, steamed milk, rose and cardamom. Available at all three cafés.\n#BrewAndBloom #Coffee #Hyderabad #Latte #CafeLife #CoffeeLovers",
+      "metrics": {
+        "reach": 9846,
+        "likes": 217,
+        "comments": 16,
+        "shares": 24,
+        "saves": 19,
+        "engagement_rate_pct": 2.8
+      },
+      "followers_at_post": 19205
+    },
+    {
+      "post_id": "BRE-022",
+      "date": "2026-10-17",
+      "day_of_week": "Saturday",
+      "time": "09:30",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "Festive offer: Diwali gift boxes at a special discount price. Grab yours now!\n#BrewAndBloom #DiwaliSale #Gifts #Coffee #Deal",
+      "metrics": {
+        "reach": 9321,
+        "likes": 53,
+        "comments": 4,
+        "shares": 7,
+        "saves": 4,
+        "engagement_rate_pct": 0.73
+      },
+      "followers_at_post": 19236
+    },
+    {
+      "post_id": "BRE-023",
+      "date": "2026-10-18",
+      "day_of_week": "Sunday",
+      "time": "12:00",
+      "pillar": "education",
+      "format": "single_image",
+      "caption": "Cold brew vs iced coffee - not the same thing!\nCold brew steeps 18 hours in cold water. Iced coffee is hot coffee, cooled.\nTeam cold brew or team iced?",
+      "metrics": {
+        "reach": 9834,
+        "likes": 115,
+        "comments": 28,
+        "shares": 23,
+        "saves": 36,
+        "engagement_rate_pct": 2.05
+      },
+      "followers_at_post": 19263
+    },
+    {
+      "post_id": "BRE-024",
+      "date": "2026-10-19",
+      "day_of_week": "Monday",
+      "time": "12:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "New on the menu: Filter Kaapi Tonic. Bright, fizzy, refreshing. Try it today at Jubilee Hills, Gachibowli and Banjara Hills.\n#BrewAndBloom #NewMenu #Coffee #Hyderabad #Tonic",
+      "metrics": {
+        "reach": 7883,
+        "likes": 44,
+        "comments": 3,
+        "shares": 3,
+        "saves": 3,
+        "engagement_rate_pct": 0.67
+      },
+      "followers_at_post": 19332
+    },
+    {
+      "post_id": "BRE-025",
+      "date": "2026-10-21",
+      "day_of_week": "Wednesday",
+      "time": "08:00",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "WEEKEND SALE! 20% discount on all bean bags. Buy now, limited time offer!\n#BrewAndBloom #Sale #Discount #Coffee #Hyderabad #Deal",
+      "metrics": {
+        "reach": 6929,
+        "likes": 32,
+        "comments": 2,
+        "shares": 3,
+        "saves": 2,
+        "engagement_rate_pct": 0.56
+      },
+      "followers_at_post": 19383
+    },
+    {
+      "post_id": "BRE-026",
+      "date": "2026-10-24",
+      "day_of_week": "Saturday",
+      "time": "12:30",
+      "pillar": "education",
+      "format": "reel",
+      "caption": "How to read a coffee bag label in 30 seconds: origin, altitude, process, roast date.\nRoast date matters most - best within 4 weeks.\nWhat do you check first?",
+      "metrics": {
+        "reach": 17282,
+        "likes": 540,
+        "comments": 124,
+        "shares": 64,
+        "saves": 159,
+        "engagement_rate_pct": 5.13
+      },
+      "followers_at_post": 19418
+    },
+    {
+      "post_id": "BRE-027",
+      "date": "2026-10-25",
+      "day_of_week": "Sunday",
+      "time": "20:00",
+      "pillar": "origin_story",
+      "format": "reel",
+      "caption": "From Araku's misty slopes to your Gachibowli desk.\nThis harvest season we visited 4 farms, met 31 growers and tasted 60 lots.\nSwipe for the journey - which photo is your favourite?",
+      "metrics": {
+        "reach": 18835,
+        "likes": 625,
+        "comments": 140,
+        "shares": 60,
+        "saves": 181,
+        "engagement_rate_pct": 5.34
+      },
+      "followers_at_post": 19481
+    },
+    {
+      "post_id": "BRE-028",
+      "date": "2026-10-26",
+      "day_of_week": "Monday",
+      "time": "08:15",
+      "pillar": "behind_the_scenes",
+      "format": "carousel",
+      "caption": "Behind the counter at Jubilee Hills: how we dial in espresso every morning before doors open.\nGrind, weigh, pull, taste, repeat.\nWant a full dial-in tutorial reel?",
+      "metrics": {
+        "reach": 18840,
+        "likes": 537,
+        "comments": 132,
+        "shares": 106,
+        "saves": 169,
+        "engagement_rate_pct": 5.01
+      },
+      "followers_at_post": 19504
+    },
+    {
+      "post_id": "BRE-029",
+      "date": "2026-10-28",
+      "day_of_week": "Wednesday",
+      "time": "12:30",
+      "pillar": "education",
+      "format": "carousel",
+      "caption": "Washed vs natural process, explained with two cups and zero jargon.\nSwipe to taste the difference with your eyes. ☕\nWhich would you try?",
+      "metrics": {
+        "reach": 16240,
+        "likes": 404,
+        "comments": 91,
+        "shares": 39,
+        "saves": 117,
+        "engagement_rate_pct": 4.01
+      },
+      "followers_at_post": 19570
+    },
+    {
+      "post_id": "BRE-030",
+      "date": "2026-10-29",
+      "day_of_week": "Thursday",
+      "time": "08:15",
+      "pillar": "promo",
+      "format": "carousel",
+      "caption": "Monday deal: buy 1 cold brew get 1 free! Cheap coffee to start your week.\n#BrewAndBloom #Offer #BOGO #Coffee #Hyderabad",
+      "metrics": {
+        "reach": 11505,
+        "likes": 122,
+        "comments": 9,
+        "shares": 16,
+        "saves": 10,
+        "engagement_rate_pct": 1.36
+      },
+      "followers_at_post": 19592
+    },
+    {
+      "post_id": "BRE-031",
+      "date": "2026-10-31",
+      "day_of_week": "Saturday",
+      "time": "20:00",
+      "pillar": "education",
+      "format": "reel",
+      "caption": "3 mistakes that make your home filter coffee bitter:\n1. Water too hot\n2. Grind too fine\n3. Stale beans\nSave this for your next brew. Which one were you guilty of?",
+      "metrics": {
+        "reach": 13127,
+        "likes": 269,
+        "comments": 63,
+        "shares": 40,
+        "saves": 81,
+        "engagement_rate_pct": 3.45
+      },
+      "followers_at_post": 19661
+    },
+    {
+      "post_id": "BRE-032",
+      "date": "2026-11-02",
+      "day_of_week": "Monday",
+      "time": "08:30",
+      "pillar": "behind_the_scenes",
+      "format": "reel",
+      "caption": "5 AM at the Kondapur roastery. 🔥\nBatch #214 of Araku Cold Brew beans just hit second crack - that tiny snap is our favourite sound in the world.\nWhat's the first sound of your morning?",
+      "metrics": {
+        "reach": 12422,
+        "likes": 469,
+        "comments": 113,
+        "shares": 86,
+        "saves": 146,
+        "engagement_rate_pct": 6.55
+      },
+      "followers_at_post": 19678
+    },
+    {
+      "post_id": "BRE-033",
+      "date": "2026-11-03",
+      "day_of_week": "Tuesday",
+      "time": "20:15",
+      "pillar": "origin_story",
+      "format": "reel",
+      "caption": "Chikmagalur, 1,100 m above sea level. The shade trees here are older than our roastery.\nThat's why this lot tastes like dark chocolate and cardamom.\nHave you ever been to a coffee estate?",
+      "metrics": {
+        "reach": 19110,
+        "likes": 907,
+        "comments": 219,
+        "shares": 158,
+        "saves": 281,
+        "engagement_rate_pct": 8.19
+      },
+      "followers_at_post": 19697
+    },
+    {
+      "post_id": "BRE-034",
+      "date": "2026-11-05",
+      "day_of_week": "Thursday",
+      "time": "12:30",
+      "pillar": "humor",
+      "format": "single_image",
+      "caption": "Irani chai and filter coffee walk into a café...\nWe're not picking sides. (We're picking filter coffee.) 😄\nChai or kaapi - settle this in the comments.",
+      "metrics": {
+        "reach": 9876,
+        "likes": 208,
+        "comments": 15,
+        "shares": 17,
+        "saves": 18,
+        "engagement_rate_pct": 2.61
+      },
+      "followers_at_post": 19747
+    },
+    {
+      "post_id": "BRE-035",
+      "date": "2026-11-07",
+      "day_of_week": "Saturday",
+      "time": "07:45",
+      "pillar": "education",
+      "format": "single_image",
+      "caption": "Cold brew vs iced coffee - not the same thing!\nCold brew steeps 18 hours in cold water. Iced coffee is hot coffee, cooled.\nTeam cold brew or team iced?",
+      "metrics": {
+        "reach": 14079,
+        "likes": 304,
+        "comments": 70,
+        "shares": 40,
+        "saves": 90,
+        "engagement_rate_pct": 3.58
+      },
+      "followers_at_post": 19777
+    },
+    {
+      "post_id": "BRE-036",
+      "date": "2026-11-09",
+      "day_of_week": "Monday",
+      "time": "18:15",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "Flat 15% off on Bloom Latte this week only. Don't miss this offer!\n#BrewAndBloom #Discount #Coffee #Offer",
+      "metrics": {
+        "reach": 4371,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0,
+        "engagement_rate_pct": 0.25
+      },
+      "followers_at_post": 19847
+    },
+    {
+      "post_id": "BRE-037",
+      "date": "2026-11-11",
+      "day_of_week": "Wednesday",
+      "time": "18:30",
+      "pillar": "promo",
+      "format": "carousel",
+      "caption": "Festive offer: Diwali gift boxes at a special discount price. Grab yours now!\n#BrewAndBloom #DiwaliSale #Gifts #Coffee #Deal",
+      "metrics": {
+        "reach": 6952,
+        "likes": 45,
+        "comments": 3,
+        "shares": 6,
+        "saves": 3,
+        "engagement_rate_pct": 0.82
+      },
+      "followers_at_post": 19904
+    },
+    {
+      "post_id": "BRE-038",
+      "date": "2026-11-12",
+      "day_of_week": "Thursday",
+      "time": "18:15",
+      "pillar": "origin_story",
+      "format": "single_image",
+      "caption": "Why single-origin? Because coffee from one hillside tastes like that hillside.\nOur Araku lot: honey, orange peel, a little spice.\nWhat does your morning cup taste like?",
+      "metrics": {
+        "reach": 8740,
+        "likes": 170,
+        "comments": 39,
+        "shares": 25,
+        "saves": 51,
+        "engagement_rate_pct": 3.26
+      },
+      "followers_at_post": 19974
+    },
+    {
+      "post_id": "BRE-039",
+      "date": "2026-11-13",
+      "day_of_week": "Friday",
+      "time": "18:30",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Our Araku Cold Brew is now available in 1-litre bottles for home and office.\nOrder in-store or on our website.\n#BrewAndBloom #ColdBrew #Coffee #Hyderabad #Office",
+      "metrics": {
+        "reach": 5707,
+        "likes": 42,
+        "comments": 3,
+        "shares": 5,
+        "saves": 3,
+        "engagement_rate_pct": 0.93
+      },
+      "followers_at_post": 20014
+    },
+    {
+      "post_id": "BRE-040",
+      "date": "2026-11-16",
+      "day_of_week": "Monday",
+      "time": "18:00",
+      "pillar": "education",
+      "format": "reel",
+      "caption": "How to read a coffee bag label in 30 seconds: origin, altitude, process, roast date.\nRoast date matters most - best within 4 weeks.\nWhat do you check first?",
+      "metrics": {
+        "reach": 7458,
+        "likes": 89,
+        "comments": 21,
+        "shares": 18,
+        "saves": 27,
+        "engagement_rate_pct": 2.08
+      },
+      "followers_at_post": 20082
+    },
+    {
+      "post_id": "BRE-041",
+      "date": "2026-11-19",
+      "day_of_week": "Thursday",
+      "time": "18:00",
+      "pillar": "promo",
+      "format": "single_image",
+      "caption": "WEEKEND SALE! 20% discount on all bean bags. Buy now, limited time offer!\n#BrewAndBloom #Sale #Discount #Coffee #Hyderabad #Deal",
+      "metrics": {
+        "reach": 6292,
+        "likes": 39,
+        "comments": 2,
+        "shares": 3,
+        "saves": 3,
+        "engagement_rate_pct": 0.75
+      },
+      "followers_at_post": 20119
+    },
+    {
+      "post_id": "BRE-042",
+      "date": "2026-11-20",
+      "day_of_week": "Friday",
+      "time": "18:15",
+      "pillar": "education",
+      "format": "reel",
+      "caption": "Washed vs natural process, explained with two cups and zero jargon.\nSwipe to taste the difference with your eyes. ☕\nWhich would you try?",
+      "metrics": {
+        "reach": 9702,
+        "likes": 164,
+        "comments": 36,
+        "shares": 15,
+        "saves": 46,
+        "engagement_rate_pct": 2.69
+      },
+      "followers_at_post": 20136
+    },
+    {
+      "post_id": "BRE-043",
+      "date": "2026-11-23",
+      "day_of_week": "Monday",
+      "time": "20:30",
+      "pillar": "education",
+      "format": "carousel",
+      "caption": "3 mistakes that make your home filter coffee bitter:\n1. Water too hot\n2. Grind too fine\n3. Stale beans\nSave this for your next brew. Which one were you guilty of?",
+      "metrics": {
+        "reach": 13803,
+        "likes": 258,
+        "comments": 62,
+        "shares": 45,
+        "saves": 80,
+        "engagement_rate_pct": 3.22
+      },
+      "followers_at_post": 20193
+    },
+    {
+      "post_id": "BRE-044",
+      "date": "2026-11-24",
+      "day_of_week": "Tuesday",
+      "time": "08:15",
+      "pillar": "community",
+      "format": "single_image",
+      "caption": "Your desk setups, your cups, your mornings. We reshared our favourite #BrewAndBloom moments from this week.\nWho should we feature next?",
+      "metrics": {
+        "reach": 14903,
+        "likes": 312,
+        "comments": 62,
+        "shares": 41,
+        "saves": 31,
+        "engagement_rate_pct": 2.99
+      },
+      "followers_at_post": 20233
+    },
+    {
+      "post_id": "BRE-045",
+      "date": "2026-11-27",
+      "day_of_week": "Friday",
+      "time": "20:00",
+      "pillar": "education",
+      "format": "single_image",
+      "caption": "Cold brew vs iced coffee - not the same thing!\nCold brew steeps 18 hours in cold water. Iced coffee is hot coffee, cooled.\nTeam cold brew or team iced?",
+      "metrics": {
+        "reach": 10630,
+        "likes": 153,
+        "comments": 35,
+        "shares": 23,
+        "saves": 46,
+        "engagement_rate_pct": 2.42
+      },
+      "followers_at_post": 20284
+    },
+    {
+      "post_id": "BRE-046",
+      "date": "2026-11-28",
+      "day_of_week": "Saturday",
+      "time": "12:45",
+      "pillar": "education",
+      "format": "carousel",
+      "caption": "How to read a coffee bag label in 30 seconds: origin, altitude, process, roast date.\nRoast date matters most - best within 4 weeks.\nWhat do you check first?",
+      "metrics": {
+        "reach": 17383,
+        "likes": 418,
+        "comments": 98,
+        "shares": 61,
+        "saves": 126,
+        "engagement_rate_pct": 4.04
+      },
+      "followers_at_post": 20337
+    },
+    {
+      "post_id": "BRE-047",
+      "date": "2026-12-01",
+      "day_of_week": "Tuesday",
+      "time": "20:00",
+      "pillar": "product",
+      "format": "reel",
+      "caption": "Fresh Chikmagalur Dark Roast beans are back in stock. 250 g and 500 g packs.\n#BrewAndBloom #CoffeeBeans #Hyderabad #Coffee",
+      "metrics": {
+        "reach": 12848,
+        "likes": 263,
+        "comments": 20,
+        "shares": 32,
+        "saves": 23,
+        "engagement_rate_pct": 2.63
+      },
+      "followers_at_post": 20384
+    },
+    {
+      "post_id": "BRE-048",
+      "date": "2026-12-02",
+      "day_of_week": "Wednesday",
+      "time": "08:15",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Seasonal special: Jaggery Mocha, made with organic jaggery from Anakapalli.\nAvailable for a limited time.\n#BrewAndBloom #Seasonal #Coffee #Hyderabad",
+      "metrics": {
+        "reach": 8697,
+        "likes": 124,
+        "comments": 9,
+        "shares": 9,
+        "saves": 10,
+        "engagement_rate_pct": 1.75
+      },
+      "followers_at_post": 20450
+    },
+    {
+      "post_id": "BRE-049",
+      "date": "2026-12-04",
+      "day_of_week": "Friday",
+      "time": "09:45",
+      "pillar": "promo",
+      "format": "reel",
+      "caption": "Monday deal: buy 1 cold brew get 1 free! Cheap coffee to start your week.\n#BrewAndBloom #Offer #BOGO #Coffee #Hyderabad",
+      "metrics": {
+        "reach": 9892,
+        "likes": 75,
+        "comments": 5,
+        "shares": 7,
+        "saves": 6,
+        "engagement_rate_pct": 0.94
+      },
+      "followers_at_post": 20477
+    },
+    {
+      "post_id": "BRE-050",
+      "date": "2026-12-05",
+      "day_of_week": "Saturday",
+      "time": "07:45",
+      "pillar": "origin_story",
+      "format": "single_image",
+      "caption": "Meet Lakshmi garu, who has grown coffee in Araku Valley for 22 years. 🌿\nEvery bag of our Araku Cold Brew beans starts on her hillside.\nWhat would you ask her if you could visit?",
+      "metrics": {
+        "reach": 19302,
+        "likes": 709,
+        "comments": 174,
+        "shares": 141,
+        "saves": 224,
+        "engagement_rate_pct": 6.47
+      },
+      "followers_at_post": 20540
+    },
+    {
+      "post_id": "BRE-051",
+      "date": "2026-12-06",
+      "day_of_week": "Sunday",
+      "time": "20:15",
+      "pillar": "origin_story",
+      "format": "single_image",
+      "caption": "From Araku's misty slopes to your Gachibowli desk.\nThis harvest season we visited 4 farms, met 31 growers and tasted 60 lots.\nSwipe for the journey - which photo is your favourite?",
+      "metrics": {
+        "reach": 18190,
+        "likes": 424,
+        "comments": 96,
+        "shares": 46,
+        "saves": 124,
+        "engagement_rate_pct": 3.79
+      },
+      "followers_at_post": 20570
+    },
+    {
+      "post_id": "BRE-052",
+      "date": "2026-12-07",
+      "day_of_week": "Monday",
+      "time": "12:45",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Introducing the Bloom Latte: espresso, steamed milk, rose and cardamom. Available at all three cafés.\n#BrewAndBloom #Coffee #Hyderabad #Latte #CafeLife #CoffeeLovers",
+      "metrics": {
+        "reach": 9945,
+        "likes": 62,
+        "comments": 4,
+        "shares": 9,
+        "saves": 5,
+        "engagement_rate_pct": 0.8
+      },
+      "followers_at_post": 20605
+    },
+    {
+      "post_id": "BRE-053",
+      "date": "2026-12-08",
+      "day_of_week": "Tuesday",
+      "time": "20:45",
+      "pillar": "product",
+      "format": "reel",
+      "caption": "New on the menu: Filter Kaapi Tonic. Bright, fizzy, refreshing. Try it today at Jubilee Hills, Gachibowli and Banjara Hills.\n#BrewAndBloom #NewMenu #Coffee #Hyderabad #Tonic",
+      "metrics": {
+        "reach": 10778,
+        "likes": 242,
+        "comments": 18,
+        "shares": 30,
+        "saves": 21,
+        "engagement_rate_pct": 2.89
+      },
+      "followers_at_post": 20668
+    },
+    {
+      "post_id": "BRE-054",
+      "date": "2026-12-10",
+      "day_of_week": "Thursday",
+      "time": "08:00",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Our Araku Cold Brew is now available in 1-litre bottles for home and office.\nOrder in-store or on our website.\n#BrewAndBloom #ColdBrew #Coffee #Hyderabad #Office",
+      "metrics": {
+        "reach": 9948,
+        "likes": 140,
+        "comments": 10,
+        "shares": 13,
+        "saves": 12,
+        "engagement_rate_pct": 1.76
+      },
+      "followers_at_post": 20698
+    },
+    {
+      "post_id": "BRE-055",
+      "date": "2026-12-11",
+      "day_of_week": "Friday",
+      "time": "20:45",
+      "pillar": "behind_the_scenes",
+      "format": "carousel",
+      "caption": "Ever wondered what 12 kg of green beans looks like before the roast?\nSwipe to watch Ravi turn Chikmagalur greens into the beans in your cup. ☕\nWhich roast level are you - light, medium or dark?",
+      "metrics": {
+        "reach": 16108,
+        "likes": 782,
+        "comments": 185,
+        "shares": 122,
+        "saves": 239,
+        "engagement_rate_pct": 8.24
+      },
+      "followers_at_post": 20739
+    },
+    {
+      "post_id": "BRE-056",
+      "date": "2026-12-12",
+      "day_of_week": "Saturday",
+      "time": "09:45",
+      "pillar": "behind_the_scenes",
+      "format": "single_image",
+      "caption": "Cupping Tuesday at the roastery.\nSix new lots, three tasters, one very serious slurping contest.\nWhich tasting note should we chase next: berry, chocolate or jaggery?",
+      "metrics": {
+        "reach": 17480,
+        "likes": 683,
+        "comments": 164,
+        "shares": 119,
+        "saves": 212,
+        "engagement_rate_pct": 6.74
+      },
+      "followers_at_post": 20803
+    },
+    {
+      "post_id": "BRE-057",
+      "date": "2026-12-14",
+      "day_of_week": "Monday",
+      "time": "08:15",
+      "pillar": "community",
+      "format": "single_image",
+      "caption": "Open mic night at Banjara Hills was full of poetry, guitars and 140 cups of Filter Kaapi Tonic.\nThank you, Hyderabad. 💛\nSee you next month?",
+      "metrics": {
+        "reach": 9836,
+        "likes": 111,
+        "comments": 22,
+        "shares": 16,
+        "saves": 11,
+        "engagement_rate_pct": 1.63
+      },
+      "followers_at_post": 20871
+    },
+    {
+      "post_id": "BRE-058",
+      "date": "2026-12-15",
+      "day_of_week": "Tuesday",
+      "time": "09:45",
+      "pillar": "community",
+      "format": "carousel",
+      "caption": "Monsoon in Hyderabad = a full café and foggy windows.\nThanks for sheltering with us this week.\nWhat's your rainy-day order?",
+      "metrics": {
+        "reach": 16082,
+        "likes": 445,
+        "comments": 90,
+        "shares": 64,
+        "saves": 45,
+        "engagement_rate_pct": 4.0
+      },
+      "followers_at_post": 20887
+    },
+    {
+      "post_id": "BRE-059",
+      "date": "2026-12-16",
+      "day_of_week": "Wednesday",
+      "time": "12:45",
+      "pillar": "product",
+      "format": "single_image",
+      "caption": "Fresh Chikmagalur Dark Roast beans are back in stock. 250 g and 500 g packs.\n#BrewAndBloom #CoffeeBeans #Hyderabad #Coffee",
+      "metrics": {
+        "reach": 9915,
+        "likes": 75,
+        "comments": 5,
+        "shares": 5,
+        "saves": 6,
+        "engagement_rate_pct": 0.92
+      },
+      "followers_at_post": 20939
+    },
+    {
+      "post_id": "BRE-060",
+      "date": "2026-12-17",
+      "day_of_week": "Thursday",
+      "time": "07:30",
+      "pillar": "behind_the_scenes",
+      "format": "reel",
+      "caption": "Our head roaster Ravi has one rule: taste every batch. Yes, every batch.\nThat's ~40 cups before breakfast. 😅\nWhat's your coffee limit?",
+      "metrics": {
+        "reach": 16073,
+        "likes": 977,
+        "comments": 224,
+        "shares": 116,
+        "saves": 289,
+        "engagement_rate_pct": 9.99
+      },
+      "followers_at_post": 20970
+    }
+  ],
+  "feedback": [
+    {
+      "date": "2026-09-25",
+      "kind": "rejected",
+      "note": "Ananya Rao (client) rejected the 'WEEKEND SALE' post draft: 'We never lead with price. Words like sale, discount, cheap, deal make us look like a chain. Sell the craft, not the price.'"
+    },
+    {
+      "date": "2026-09-29",
+      "kind": "approved",
+      "note": "Ananya Rao (client) loved the Kondapur roastery 5 AM post: 'This is exactly us. More behind-the-scenes content like this please.'"
+    },
+    {
+      "date": "2026-10-06",
+      "kind": "rejected",
+      "note": "Ananya Rao (client) sent back a product caption: 'Too many hashtags. Max 3, and #BrewAndBloom must always be one of them. Six hashtags looks desperate.'"
+    },
+    {
+      "date": "2026-10-13",
+      "kind": "approved",
+      "note": "Ananya Rao (client) approved the Lakshmi garu Araku farmer story and said: 'Farmer and origin stories are our heart. Our community responds to the people behind the coffee.'"
+    },
+    {
+      "date": "2026-10-19",
+      "kind": "rejected",
+      "note": "Ananya Rao (client) rejected a long educational caption: 'Keep Instagram captions under 60 words. People are scrolling on their commute.'"
+    },
+    {
+      "date": "2026-10-26",
+      "kind": "note",
+      "note": "Ananya Rao (client) said in the monthly review: 'The posts ending with a question got way more comments. Let's always end with a question to our followers.'"
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "rejected",
+      "note": "Ananya Rao (client) rejected a draft that said 'Our premium beverages deliver an exceptional experience': 'This sounds like a corporate press release. We talk like a friendly barista, warm and playful.'"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "note",
+      "note": "Agency decision: starting this week we are testing moving posts from 8 AM to 6 PM to catch the evening commute crowd."
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "note",
+      "note": "Ananya Rao (client) in the weekly sync: 'Engagement dipped the last two weeks. Reach is down. What changed?'"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "note",
+      "note": "Agency decision: the 6 PM posting-time test is over. Engagement fell about 30% during the test, so we are moving back to 7-9 AM morning slots."
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "approved",
+      "note": "Ananya Rao (client) approved the HITEC City traffic cold brew post: 'Local Hyderabad humour works! The IT corridor crowd loves seeing their commute in our posts.'"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "rejected",
+      "note": "Ananya Rao (client) rejected a caption with 5 emoji: 'One or two emoji is charming, five is noise.'"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "note",
+      "note": "Ananya Rao (client) in the quarterly review: 'Monday posts never seem to land. Can we stop posting on Mondays and put more energy into Tuesday and Thursday?'"
+    }
+  ],
+  "period": {
+    "start": "2026-09-19",
+    "end": "2026-12-18"
+  }
+}

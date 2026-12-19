@@ -1,0 +1,9 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/local-memory-*.json
+.DS_Store
+.streamlit/secrets.toml
