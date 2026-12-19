@@ -166,9 +166,13 @@ pytest -q    # 15 offline tests
 
 ## Team
 
-| Name | Role |
+| Name | Contribution |
 |---|---|
-| Lenka Leela Krishna Sai Bharat | |
-| | |
+| Lenka Leela Krishna Sai Bharat | Team lead. Agent architecture, Hindsight integration, Streamlit app, demo |
+| Gaddam Snehith Raj | Memory design: bank missions, directives, retain/recall/reflect flow |
+| Harshini Senisetty | Evaluation: Brand-Fit scoring and learning-curve experiment |
+| Mylavarapu L Siva Jyothi Likhitha Ganga | UI/UX: visual design, colour system, charts, demo flow |
+| Sazida Velluri | Data: synthetic brand datasets, client feedback and hidden performance patterns |
+| Uppu Rohini | Product and business case: agency research, pricing, pitch and documentation |
 
 Built with Hindsight by Vectorize, Groq and Streamlit. Development environment includes Band AI desktop, as required by the hackathon.
