@@ -168,8 +168,8 @@ pytest -q    # 15 offline tests
 
 | Name | Contribution |
 |---|---|
-| Lenka Leela Krishna Sai Bharat | Team lead. Agent architecture, Hindsight integration, Streamlit app, demo |
-| Gaddam Snehith Raj | Memory design: bank missions, directives, retain/recall/reflect flow |
+| Gaddam Snehith Raj | Team lead. Memory design: bank missions, directives, retain/recall/reflect flow |
+| Lenka Leela Krishna Sai Bharat | Agent architecture, Hindsight integration, Streamlit app, demo |
 | Harshini Senisetty | Evaluation: Brand-Fit scoring and learning-curve experiment |
 | Mylavarapu L Siva Jyothi Likhitha Ganga | UI/UX: visual design, colour system, charts, demo flow |
 | Sazida Velluri | Data: synthetic brand datasets, client feedback and hidden performance patterns |
